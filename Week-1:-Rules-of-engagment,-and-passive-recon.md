@@ -1,4 +1,4 @@
-## Good Ideas for passive recon:
+## Good Ideas For Passive Recon:
 - Whois domain lookup for contact info and email domain
 - MX lookup to find email provider for email domain
 - look for outward services, and their IP
