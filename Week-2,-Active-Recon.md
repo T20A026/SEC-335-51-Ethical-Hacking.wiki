@@ -12,6 +12,10 @@
 - **-TX** allows you to adjust the intensity of the scan either making it slower or quicker, but also less or more detectable
 - Just running nmap with no arguments returns a very useful list of additional options. 
 
+## Dirb basic command
+- ```sudo dirb http://X.X.X.X/ /DICTIONARY/``` letx you scan through website directories using a dictionary
+- Default dictionary of dirb is /usr/share/wordlists/dirb/common.txt
+
 ## Trials and Tribulations
 - Lots of attempts with syntax and formmating in both commands
 - Never used awk before, learned how to use it (very roughly) for filtering multi line outputs
