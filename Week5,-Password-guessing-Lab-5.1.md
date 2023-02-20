@@ -9,3 +9,4 @@
 ## rsmangler
 - rsmagler is used to "mangle" words in a wordlist in an attempt to create password variations of the words
 - Command usage (in this lab) ```sudo rsmangler --file origonal.txt -m (minimum length) -x (max length) -l -s -e -i -p -u -a --output newwordlist.txt```
+
