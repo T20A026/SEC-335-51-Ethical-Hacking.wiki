@@ -1,8 +1,8 @@
 ## Reverse Shell for Windows, Linux, and Python
 
-A reverse shell is a valuable tool for gaining access to a target, allowing you to have a shell connection to execute and try commands. 
+A reverse shell is a valuable tool for gaining access to a target, allowing you to have a shell connection to execute and try commands. I used Weevely, a simple backdoor.php on a insecure ftp server, and I used a compromised ssh account. 
 
-There are a few different command sto use based on your target platform, 
+There are a few different commands t0 use based on your target platform, 
 
 NOTE: These commands assume you are attacking with a linux system
 
