@@ -9,3 +9,7 @@ Command to show the databases at a vulnerable site:
 Command to show entries in table in database
 
 ```python sqlmap.py -u "http://www.site.com/section.php?id=51" --columns -D databas -T table```
+
+Source:
+
+https://www.binarytides.com/sqlmap-hacking-tutorial/
