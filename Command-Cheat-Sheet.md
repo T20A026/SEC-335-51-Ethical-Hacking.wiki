@@ -27,3 +27,55 @@ After:
 
 ![image](https://github.com/T20A026/SEC-335-51-Ethical-Hacking/assets/70958837/04e3ffdd-d5c7-4f96-b87a-9633fda6ad41)
 
+
+## tshark
+
+### Specify a specific interface on the host to listen from:
+
+```tshark -i ensXX```
+
+### Write to and from files for later review
+
+To Write: ```tshark -w CAPTURE.pcap``` 
+
+To Read: ```tshark -r CAPTURE.pcap```
+
+### To Specify a packet count
+
+X= packet count ```tshark -c X```
+
+### To show addresses, not names
+
+```tcpdump -n```
+
+### To show packets in ASCII
+
+```tcpdump -A```
+
+### To Show in hex
+
+```tcpdump -XX```
+
+### To show ethernet headers
+
+```tcpdump -e```
+
+### To show Time to Live
+
+```tcpdump -ttt```
+
+### To find packets larger the a defined size
+
+```tcpdump greater XXXX```
+
+### To find packets based on protocol
+
+```tcpdump "command" arp```
+
+
+
+
+
+
+
+
