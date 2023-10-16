@@ -54,11 +54,11 @@ IF you only have a reverse shell on the target this gets a tad bit more complica
 
 2) Now with the following command we can generate SSH Keys without an interactive prompt:
 
-Make a new directory for the keys to be made, on the target system, with the name of the burner user for ease of remeberance
+Make a new directory for the keys to be made, on the target system, with the name of the burner user for ease of remembrance
 
 Now run the following:
 
-```ssh-keygen -N "" -C _USERNAME_ -f _UNSERNAME_```
+```ssh-keygen -N "" -C _USERNAME_ -f _USERNAME_```
 
 Maker sure the USERNAME matches the burner account you made
 
